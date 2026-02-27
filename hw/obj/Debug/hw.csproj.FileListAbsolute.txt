@@ -1,0 +1,7 @@
+C:\Users\Adam\Desktop\hw\hw\bin\Debug\hw.exe.config
+C:\Users\Adam\Desktop\hw\hw\bin\Debug\hw.exe
+C:\Users\Adam\Desktop\hw\hw\bin\Debug\hw.pdb
+C:\Users\Adam\Desktop\hw\hw\obj\Debug\hw.csproj.AssemblyReference.cache
+C:\Users\Adam\Desktop\hw\hw\obj\Debug\hw.csproj.CoreCompileInputs.cache
+C:\Users\Adam\Desktop\hw\hw\obj\Debug\hw.exe
+C:\Users\Adam\Desktop\hw\hw\obj\Debug\hw.pdb
